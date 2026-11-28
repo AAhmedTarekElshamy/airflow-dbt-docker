@@ -1,0 +1,15 @@
+
+.env
+
+logs/
+config/airflow.cfg
+
+__pycache__/
+
+*.pyc
+dags/create_table_dag.py
+dags/insert_customers_from_file.py
+dags/myfirstdag.py
+dags/sales_variables.py
+dags/sql/
+
